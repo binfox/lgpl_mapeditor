@@ -44,3 +44,7 @@ Event $0204 Mausrad zum Zoomen
 extra_splash HTML Gadget entfernt (Machte probleme bei Windows 10)
 editor_slide Sliden nun richtig herum
 event $0201 & event $0202 - 2. Maustaste zum scrollen
+
+## Java-Port
+
+Ein erster Java-Port (Core-Logik + UMF-Header-Parser) liegt in `java_port/`.
